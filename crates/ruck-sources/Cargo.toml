@@ -1,0 +1,10 @@
+[package]
+name = "ruck-sources"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bstr.workspace = true
+gix.workspace = true
+thiserror.workspace = true

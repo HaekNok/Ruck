@@ -1,0 +1,13 @@
+[package]
+name = "ruck-rules"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aho-corasick.workspace = true
+regex.workspace = true
+regex-automata.workspace = true
+ruck-core = { path = "../ruck-core" }
+secrecy.workspace = true
+zeroize.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "ruck-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ruck"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+ruck-core = { path = "../ruck-core" }
+ruck-report = { path = "../ruck-report" }
+ruck-rules = { path = "../ruck-rules" }
+ruck-sources = { path = "../ruck-sources" }

@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ruck-core",
+    "crates/ruck-rules",
+    "crates/ruck-sources",
+    "crates/ruck-report",
+    "crates/ruck-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+aho-corasick = "1.1"
+anstyle = "1.0"
+blake3 = "1.8"
+bstr = "1.11"
+clap = { version = "4.5", features = ["derive"] }
+gix = { version = "0.70", default-features = false, features = ["status", "blob-diff", "index", "revision", "worktree-stream"] }
+regex = "1.11"
+regex-automata = "0.4"
+secrecy = "0.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+zeroize = "1.8"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
